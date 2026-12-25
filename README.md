@@ -1,6 +1,6 @@
 <h1>Hi, I'm Adithya Krishnan K L 👋</h1>
 
-**AI & automation developer from Kerala, India.** BCA student at SB College, Changanassery.
+**AI & automation developer from Kerala, India.**
 I build AI agents, bots and small fast tools, mostly in Python, Rust and TypeScript.
 
 [Portfolio](https://devadi321.github.io) · [LinkedIn](https://www.linkedin.com/in/adithya-krishnankl) · [Email](mailto:awadithyan@gmail.com)
