@@ -1,40 +1,36 @@
-# 👋 Hi, I'm Adithyan
+<h1>Hi, I'm Adithya Krishnan K L 👋</h1>
 
-**Freelance AI Developer** · IT Support Specialist · Cybersecurity · Web Testing & QA
+**AI & automation developer from Kerala, India.** BCA student at SB College, Changanassery.
+I build AI agents, bots and small fast tools, mostly in Python, Rust and TypeScript.
 
-I build practical AI systems — agents, automation, chatbots — and keep the infrastructure running. 50+ AI projects shipped.
-
----
-
-## 🚀 Featured Projects
-
-- **[EscrowEase](https://github.com/Devadi321/escrowease)** — Freelancer escrow with an AI referee. Client funds held via PayPal sandbox; AI judges the deliverable, then releases or refunds. 🏆 PayPal AI Hackathon submission.
-- **[PaisaPilot](https://github.com/Devadi321/paisapilot)** — Voice-first money copilot, a simulated Alexa+ experience. 🏆 Amazon Developer Hackathon submission.
-- **[CaptionBeast](https://github.com/Devadi321/CaptionBeast)** — AI caption generator (Whisper + MoviePy) that took content from hundreds of views to 30K and 100K.
-- **[uptime-guard](https://github.com/Devadi321/uptime-guard)** — Real-time system status page and incident management dashboard. Next.js 14 + Shadcn/UI.
-- **[cmd-clone](https://github.com/Devadi321/cmd-clone)** — AI coding agent that learns your taste. Node.js, Ink, DeepSeek.
+[Portfolio](https://devadi321.github.io) · [LinkedIn](https://www.linkedin.com/in/adithya-krishnankl) · [Email](mailto:awadithyan@gmail.com)
 
 ---
+
+## 🚀 Best work
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**EscrowEase**](https://github.com/Devadi321/escrowease) | Freelancer escrow with an AI referee that checks the work, then releases or refunds (PayPal sandbox) | Python, FastAPI |
+| [**PaisaPilot**](https://github.com/Devadi321/paisapilot) | Voice-first money copilot, a simulated Alexa+ experience | Python |
+| [**CaptionBeast**](https://github.com/Devadi321/CaptionBeast) | Upload a video, get animated captions burned in · [live](https://caption-beast.vercel.app) | Whisper, MoviePy, FastAPI |
+| [**ForgetMeNot**](https://github.com/Devadi321/forgetmenot) | Chat agent whose long-term memory is a graph | Python, FalkorDB |
+| [**Vector Memory Brain**](https://github.com/Devadi321/vector-memory-brain) | Tiny vector database with an HNSW index and zero crates | Rust |
+| [**Local AI Agent**](https://github.com/Devadi321/local-ai-agent) | Mini coding agent: plan, run a tool, read the result, repeat | Rust |
+
+## 🧰 More to explore
+
+- **AI agents:** [ExamPilot](https://github.com/Devadi321/exampilot) · [TastePilot](https://github.com/Devadi321/tastepilot) · [Phone Agent](https://github.com/Devadi321/phone-agent) (Go, runs on Android) · [cmd-clone](https://github.com/Devadi321/cmd-clone)
+- **Rust tools:** [voice-maker](https://github.com/Devadi321/voice-maker) · [net-combine](https://github.com/Devadi321/net-combine) · [phone-cleaner](https://github.com/Devadi321/phone-cleaner) · [recon-kit](https://github.com/Devadi321/recon-kit)
+- **Web apps:** [Landify](https://github.com/Devadi321/landify) (drag-and-drop landing page builder)
 
 ## 🛠️ Stack
 
-**AI / Backend:** Python, FastAPI, LLM APIs, AI agents, Playwright automation
-**Web:** JavaScript, HTML/CSS, Next.js, React
-**Data:** SQL, Pandas, NumPy, Scikit-learn
-**Ops:** Linux, Git, Docker
-**Security & Quality:** Cybersecurity fundamentals, web testing & QA
+**Languages:** Python · Rust · TypeScript · JavaScript · Go · SQL
+**AI:** LLM APIs · agents · Whisper · vector and graph memory
+**Web:** FastAPI · Flask · Next.js · React · Tailwind
+**Tools:** Docker · Linux · Git · Playwright
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Devadi321&show_icons=true&theme=transparent" alt="GitHub Stats" />
-</p>
-
----
-
-## 📫 Contact
-
-- Email: [awadithyan@gmail.com](mailto:awadithyan@gmail.com)
-- LinkedIn: [adithya-krishnankl](https://www.linkedin.com/in/adithya-krishnankl)
+Open to freelance work in AI agents, automation and web apps. [Email me](mailto:awadithyan@gmail.com).
